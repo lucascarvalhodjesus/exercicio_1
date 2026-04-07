@@ -1,0 +1,8 @@
+/home/carlos/NetBeansProjects/PrjExercicioMoodle/src/main/java/com/mycompany/prjexerciciomoodle/PrjExercicioMoodle.java
+/home/carlos/NetBeansProjects/PrjExercicioMoodle/src/main/java/com/mycompany/prjexerciciomoodle/bo/PessoaBO.java
+/home/carlos/NetBeansProjects/PrjExercicioMoodle/src/main/java/com/mycompany/prjexerciciomoodle/dao/PessoaDAO.java
+/home/carlos/NetBeansProjects/PrjExercicioMoodle/src/main/java/com/mycompany/prjexerciciomoodle/menu/Menu.java
+/home/carlos/NetBeansProjects/PrjExercicioMoodle/src/main/java/com/mycompany/prjexerciciomoodle/models/Pessoa.java
+/home/carlos/NetBeansProjects/PrjExercicioMoodle/src/main/java/com/mycompany/prjexerciciomoodle/models/Veiculo.java
+/home/carlos/NetBeansProjects/PrjExercicioMoodle/src/main/java/com/mycompany/prjexerciciomoodle/util/EscreverArquivo.java
+/home/carlos/NetBeansProjects/PrjExercicioMoodle/src/main/java/com/mycompany/prjexerciciomoodle/util/LerArquivo.java
